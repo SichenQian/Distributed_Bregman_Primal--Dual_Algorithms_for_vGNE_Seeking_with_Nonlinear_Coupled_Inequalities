@@ -1,6 +1,7 @@
 *.asv
 *.m~
 *.fig
+*.png
 *.mat
 *.mex*
 *.log
