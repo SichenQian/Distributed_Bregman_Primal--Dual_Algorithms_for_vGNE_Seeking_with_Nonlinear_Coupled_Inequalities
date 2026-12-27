@@ -44,6 +44,9 @@ Table II uses the manuscript's rounding conventions. The CSV retains additional 
 @unpublished{QianBregman,
   author = {Qian, Sichen and Liu, Hongzhe and Yu, Wenwu and Zheng, Wei Xing},
   title  = {{Distributed Bregman Primal--Dual Algorithms for Nonlinearly Coupled Games: Exponential Rates and Global Variational Nash Equilibria}},
+  year   = {2026},
   note   = {Preprint}
 }
 ```
+
+The [TCYB-v2-reproducibility release](https://github.com/SichenQian/Distributed_Bregman_Primal--Dual_Algorithms_for_Nonlinearly_Coupled_Games/releases/tag/TCYB-v2-reproducibility) contains the MATLAB code, data and figures for this preprint.
